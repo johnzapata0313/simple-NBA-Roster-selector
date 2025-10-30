@@ -1,22 +1,5 @@
-# 📊 Project: Simple API 1
+# Simple NBA Randomizer
 
-### Goal: Display data returned from an api
+![38D03A5D-7EC2-4128-83B4-69991058A6E5](https://github.com/user-attachments/assets/94b573af-b827-448c-ae4c-9a291b02c1a7)
 
-### How to submit your code for review:
-
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
-
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+A dynamic web application that generates random NBA players at the click of a button. Built with vanilla HTML, CSS, and JavaScript, this project uses the fetch API to retrieve player data from an NBA API (BallDontLieAPI), displaying player information in an engaging interface. T The styling includes animated glowing text, 3D button effects with ripple animations, and a fully responsive layout that works seamlessly across all devices. Any NBA fan would be excited to try my web app out!
